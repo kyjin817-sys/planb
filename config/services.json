@@ -1,0 +1,313 @@
+[
+ {
+  "id": "notion",
+  "name": "Notion",
+  "company": "Notion Labs",
+  "status_host": "www.notion-status.com",
+  "aliases": [
+   "Notion",
+   "노션"
+  ],
+  "source": "notion"
+ },
+ {
+  "id": "asana",
+  "name": "Asana",
+  "company": "Asana",
+  "status_host": "status.asana.com",
+  "aliases": [
+   "Asana",
+   "아사나"
+  ],
+  "source": "asana"
+ },
+ {
+  "id": "trello",
+  "name": "Trello",
+  "company": "Atlassian",
+  "status_host": "trello.status.atlassian.com",
+  "aliases": [
+   "Trello",
+   "트렐로"
+  ],
+  "source": "trello"
+ },
+ {
+  "id": "jira",
+  "name": "Jira",
+  "company": "Atlassian",
+  "status_host": "jira-software.status.atlassian.com",
+  "aliases": [
+   "Jira",
+   "지라"
+  ],
+  "source": "jira"
+ },
+ {
+  "id": "confluence",
+  "name": "Confluence",
+  "company": "Atlassian",
+  "status_host": "confluence.status.atlassian.com",
+  "aliases": [
+   "Confluence",
+   "컨플루언스"
+  ],
+  "source": "confluence"
+ },
+ {
+  "id": "clickup",
+  "name": "ClickUp",
+  "company": "ClickUp",
+  "status_host": "status.clickup.com",
+  "aliases": [
+   "ClickUp",
+   "클릭업"
+  ],
+  "source": "clickup"
+ },
+ {
+  "id": "monday",
+  "name": "monday.com",
+  "company": "monday.com",
+  "status_host": "status.monday.com",
+  "aliases": [
+   "Monday.com",
+   "먼데이닷컴"
+  ],
+  "source": "monday"
+ },
+ {
+  "id": "linear",
+  "name": "Linear",
+  "company": "Linear",
+  "status_host": "linearstatus.com",
+  "aliases": [
+   "Linear"
+  ],
+  "source": "linear"
+ },
+ {
+  "id": "github-copilot",
+  "name": "GitHub Copilot",
+  "company": "GitHub",
+  "status_host": "www.githubstatus.com",
+  "aliases": [
+   "GitHub Copilot",
+   "깃허브 코파일럿"
+  ],
+  "source": "github",
+  "components": [
+   "Copilot",
+   "Copilot AI Model Providers"
+  ]
+ },
+ {
+  "id": "github-actions",
+  "name": "GitHub Actions",
+  "company": "GitHub",
+  "status_host": "www.githubstatus.com",
+  "aliases": [
+   "GitHub Actions"
+  ],
+  "source": "github",
+  "components": [
+   "Actions"
+  ]
+ },
+ {
+  "id": "github",
+  "name": "GitHub (저장소·이슈)",
+  "company": "GitHub",
+  "status_host": "www.githubstatus.com",
+  "aliases": [
+   "GitHub",
+   "깃허브"
+  ],
+  "source": "github",
+  "components": [
+   "Git Operations",
+   "Pull Requests",
+   "Issues",
+   "API Requests"
+  ]
+ },
+ {
+  "id": "cursor",
+  "name": "Cursor",
+  "company": "Anysphere",
+  "status_host": "status.cursor.com",
+  "aliases": [
+   "Cursor"
+  ],
+  "source": "cursor",
+  "components": [
+   "IDE",
+   "Third-party Model Providers",
+   "Grok Build: Terminal UI",
+   "Grok Build: Cloud Agents"
+  ]
+ },
+ {
+  "id": "claude-code",
+  "name": "Claude Code",
+  "company": "Anthropic",
+  "status_host": "status.claude.com",
+  "aliases": [
+   "Claude Code"
+  ],
+  "source": "claude",
+  "components": [
+   "Claude Code"
+  ]
+ },
+ {
+  "id": "claude",
+  "name": "Claude",
+  "company": "Anthropic",
+  "status_host": "status.claude.com",
+  "aliases": [
+   "Claude",
+   "클로드"
+  ],
+  "source": "claude",
+  "components": [
+   "claude.ai"
+  ]
+ },
+ {
+  "id": "chatgpt",
+  "name": "ChatGPT",
+  "company": "OpenAI",
+  "status_host": "status.openai.com",
+  "aliases": [
+   "ChatGPT",
+   "챗GPT"
+  ],
+  "source": "chatgpt"
+ },
+ {
+  "id": "perplexity",
+  "name": "Perplexity",
+  "company": "Perplexity",
+  "status_host": "status.perplexity.com",
+  "aliases": [
+   "Perplexity",
+   "퍼플렉시티"
+  ],
+  "source": "perplexity"
+ },
+ {
+  "id": "bubble",
+  "name": "Bubble",
+  "company": "Bubble",
+  "status_host": "status.bubble.io",
+  "aliases": [
+   "Bubble"
+  ],
+  "source": "bubble"
+ },
+ {
+  "id": "lovable",
+  "name": "Lovable",
+  "company": "Lovable",
+  "status_host": "status.lovable.dev",
+  "aliases": [
+   "Lovable"
+  ],
+  "source": "lovable"
+ },
+ {
+  "id": "webflow",
+  "name": "Webflow",
+  "company": "Webflow",
+  "status_host": "status.webflow.com",
+  "aliases": [
+   "Webflow"
+  ],
+  "source": "webflow"
+ },
+ {
+  "id": "airtable",
+  "name": "Airtable",
+  "company": "Airtable",
+  "status_host": "status.airtable.com",
+  "aliases": [
+   "Airtable",
+   "에어테이블"
+  ],
+  "source": "airtable"
+ },
+ {
+  "id": "zapier",
+  "name": "Zapier",
+  "company": "Zapier",
+  "status_host": "status.zapier.com",
+  "aliases": [
+   "Zapier",
+   "재피어"
+  ],
+  "source": "zapier"
+ },
+ {
+  "id": "miro",
+  "name": "Miro",
+  "company": "Miro",
+  "status_host": "status.miro.com",
+  "aliases": [
+   "Miro"
+  ],
+  "source": "miro"
+ },
+ {
+  "id": "figma",
+  "name": "Figma",
+  "company": "Figma",
+  "status_host": "status.figma.com",
+  "aliases": [
+   "Figma",
+   "피그마"
+  ],
+  "source": "figma"
+ },
+ {
+  "id": "canva",
+  "name": "Canva",
+  "company": "Canva",
+  "status_host": "www.canvastatus.com",
+  "aliases": [
+   "Canva",
+   "캔바"
+  ],
+  "source": "canva"
+ },
+ {
+  "id": "vercel",
+  "name": "Vercel",
+  "company": "Vercel",
+  "status_host": "www.vercel-status.com",
+  "aliases": [
+   "Vercel"
+  ],
+  "source": "vercel"
+ },
+ {
+  "id": "render",
+  "name": "Render",
+  "company": "Render",
+  "status_host": "status.render.com",
+  "aliases": [
+   "Render"
+  ],
+  "source": "render"
+ },
+ {
+  "id": "supabase",
+  "name": "Supabase",
+  "company": "Supabase",
+  "status_host": "status.supabase.com",
+  "aliases": [
+   "Supabase"
+  ],
+  "source": "supabase"
+ }
+]
