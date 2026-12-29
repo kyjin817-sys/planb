@@ -1,0 +1,1233 @@
+{
+ "week": "2026-12-27",
+ "answers": 144,
+ "tools": {
+  "notion": {
+   "answers": 32,
+   "risk_answers": 1,
+   "together": [
+    {
+     "id": "asana",
+     "answers": 17
+    },
+    {
+     "id": "clickup",
+     "answers": 16
+    },
+    {
+     "id": "trello",
+     "answers": 14
+    },
+    {
+     "id": "jira",
+     "answers": 13
+    },
+    {
+     "id": "monday",
+     "answers": 9
+    },
+    {
+     "id": "confluence",
+     "answers": 7
+    },
+    {
+     "id": "linear",
+     "answers": 7
+    },
+    {
+     "id": "github",
+     "answers": 4
+    },
+    {
+     "id": "chatgpt",
+     "answers": 2
+    },
+    {
+     "id": "claude",
+     "answers": 2
+    },
+    {
+     "id": "bubble",
+     "answers": 1
+    },
+    {
+     "id": "github-copilot",
+     "answers": 1
+    },
+    {
+     "id": "miro",
+     "answers": 1
+    },
+    {
+     "id": "perplexity",
+     "answers": 1
+    }
+   ],
+   "questions": [
+    {
+     "slug": "productivity-groupware-best-general-4",
+     "text": "사내 위키로 쓰기 좋은 툴 뭐 있어?",
+     "answers": 6
+    },
+    {
+     "slug": "productivity-best-general-3",
+     "text": "회사에서 쓰기 좋은 협업툴 추천해 줘",
+     "answers": 5
+    },
+    {
+     "slug": "project-management-tools-ko",
+     "text": "가장 좋은 프로젝트 관리 도구는?",
+     "answers": 5
+    },
+    {
+     "slug": "project-management-tools-small-teams-ko",
+     "text": "소규모 팀에 가장 잘 맞는 프로젝트 관리 도구는?",
+     "answers": 5
+    },
+    {
+     "slug": "project-management-tools-offer-value-tight-budget-ko",
+     "text": "예산이 적을 때 쓰기 좋은 가성비 프로젝트 관리 도구는?",
+     "answers": 4
+    },
+    {
+     "slug": "productivity-projects-best-general",
+     "text": "개발팀 이슈 관리 툴은 뭐가 좋아?",
+     "answers": 3
+    },
+    {
+     "slug": "ai-assistants-businesses-ko",
+     "text": "기업용으로 가장 좋은 AI 어시스턴트는?",
+     "answers": 1
+    },
+    {
+     "slug": "ai-assistants-everyday-tasks-ko",
+     "text": "일상 업무에 가장 좋은 AI 어시스턴트는?",
+     "answers": 1
+    },
+    {
+     "slug": "no-code-platforms-non-technical-founders-ko",
+     "text": "개발 지식이 없는 창업자에게 가장 좋은 노코드 플랫폼은?",
+     "answers": 1
+    },
+    {
+     "slug": "productivity-projects-best-general-2",
+     "text": "간트 차트로 일정 관리하기 좋은 프로젝트 관리 툴 추천해 줘",
+     "answers": 1
+    }
+   ]
+  },
+  "asana": {
+   "answers": 24,
+   "risk_answers": 0,
+   "together": [
+    {
+     "id": "clickup",
+     "answers": 21
+    },
+    {
+     "id": "notion",
+     "answers": 17
+    },
+    {
+     "id": "trello",
+     "answers": 15
+    },
+    {
+     "id": "jira",
+     "answers": 13
+    },
+    {
+     "id": "monday",
+     "answers": 12
+    },
+    {
+     "id": "linear",
+     "answers": 7
+    },
+    {
+     "id": "canva",
+     "answers": 1
+    },
+    {
+     "id": "confluence",
+     "answers": 1
+    },
+    {
+     "id": "github",
+     "answers": 1
+    },
+    {
+     "id": "miro",
+     "answers": 1
+    }
+   ],
+   "questions": [
+    {
+     "slug": "project-management-tools-ko",
+     "text": "가장 좋은 프로젝트 관리 도구는?",
+     "answers": 6
+    },
+    {
+     "slug": "project-management-tools-small-teams-ko",
+     "text": "소규모 팀에 가장 잘 맞는 프로젝트 관리 도구는?",
+     "answers": 5
+    },
+    {
+     "slug": "productivity-best-general-3",
+     "text": "회사에서 쓰기 좋은 협업툴 추천해 줘",
+     "answers": 4
+    },
+    {
+     "slug": "productivity-projects-best-general-2",
+     "text": "간트 차트로 일정 관리하기 좋은 프로젝트 관리 툴 추천해 줘",
+     "answers": 4
+    },
+    {
+     "slug": "project-management-tools-offer-value-tight-budget-ko",
+     "text": "예산이 적을 때 쓰기 좋은 가성비 프로젝트 관리 도구는?",
+     "answers": 4
+    },
+    {
+     "slug": "productivity-projects-best-general",
+     "text": "개발팀 이슈 관리 툴은 뭐가 좋아?",
+     "answers": 1
+    }
+   ]
+  },
+  "trello": {
+   "answers": 18,
+   "risk_answers": 0,
+   "together": [
+    {
+     "id": "clickup",
+     "answers": 16
+    },
+    {
+     "id": "asana",
+     "answers": 15
+    },
+    {
+     "id": "notion",
+     "answers": 14
+    },
+    {
+     "id": "jira",
+     "answers": 10
+    },
+    {
+     "id": "linear",
+     "answers": 7
+    },
+    {
+     "id": "monday",
+     "answers": 7
+    },
+    {
+     "id": "github",
+     "answers": 1
+    },
+    {
+     "id": "miro",
+     "answers": 1
+    }
+   ],
+   "questions": [
+    {
+     "slug": "project-management-tools-offer-value-tight-budget-ko",
+     "text": "예산이 적을 때 쓰기 좋은 가성비 프로젝트 관리 도구는?",
+     "answers": 6
+    },
+    {
+     "slug": "project-management-tools-small-teams-ko",
+     "text": "소규모 팀에 가장 잘 맞는 프로젝트 관리 도구는?",
+     "answers": 6
+    },
+    {
+     "slug": "project-management-tools-ko",
+     "text": "가장 좋은 프로젝트 관리 도구는?",
+     "answers": 4
+    },
+    {
+     "slug": "productivity-best-general-3",
+     "text": "회사에서 쓰기 좋은 협업툴 추천해 줘",
+     "answers": 1
+    },
+    {
+     "slug": "productivity-projects-best-general",
+     "text": "개발팀 이슈 관리 툴은 뭐가 좋아?",
+     "answers": 1
+    }
+   ]
+  },
+  "jira": {
+   "answers": 19,
+   "risk_answers": 1,
+   "together": [
+    {
+     "id": "asana",
+     "answers": 13
+    },
+    {
+     "id": "notion",
+     "answers": 13
+    },
+    {
+     "id": "clickup",
+     "answers": 12
+    },
+    {
+     "id": "linear",
+     "answers": 10
+    },
+    {
+     "id": "trello",
+     "answers": 10
+    },
+    {
+     "id": "monday",
+     "answers": 8
+    },
+    {
+     "id": "github",
+     "answers": 6
+    },
+    {
+     "id": "canva",
+     "answers": 1
+    },
+    {
+     "id": "confluence",
+     "answers": 1
+    }
+   ],
+   "questions": [
+    {
+     "slug": "productivity-projects-best-general",
+     "text": "개발팀 이슈 관리 툴은 뭐가 좋아?",
+     "answers": 6
+    },
+    {
+     "slug": "project-management-tools-ko",
+     "text": "가장 좋은 프로젝트 관리 도구는?",
+     "answers": 6
+    },
+    {
+     "slug": "project-management-tools-small-teams-ko",
+     "text": "소규모 팀에 가장 잘 맞는 프로젝트 관리 도구는?",
+     "answers": 3
+    },
+    {
+     "slug": "project-management-tools-offer-value-tight-budget-ko",
+     "text": "예산이 적을 때 쓰기 좋은 가성비 프로젝트 관리 도구는?",
+     "answers": 2
+    },
+    {
+     "slug": "productivity-best-general-3",
+     "text": "회사에서 쓰기 좋은 협업툴 추천해 줘",
+     "answers": 1
+    },
+    {
+     "slug": "productivity-projects-best-general-2",
+     "text": "간트 차트로 일정 관리하기 좋은 프로젝트 관리 툴 추천해 줘",
+     "answers": 1
+    }
+   ]
+  },
+  "confluence": {
+   "answers": 7,
+   "risk_answers": 0,
+   "together": [
+    {
+     "id": "notion",
+     "answers": 7
+    },
+    {
+     "id": "asana",
+     "answers": 1
+    },
+    {
+     "id": "jira",
+     "answers": 1
+    },
+    {
+     "id": "monday",
+     "answers": 1
+    }
+   ],
+   "questions": [
+    {
+     "slug": "productivity-groupware-best-general-4",
+     "text": "사내 위키로 쓰기 좋은 툴 뭐 있어?",
+     "answers": 6
+    },
+    {
+     "slug": "productivity-best-general-3",
+     "text": "회사에서 쓰기 좋은 협업툴 추천해 줘",
+     "answers": 1
+    }
+   ]
+  },
+  "clickup": {
+   "answers": 26,
+   "risk_answers": 0,
+   "together": [
+    {
+     "id": "asana",
+     "answers": 21
+    },
+    {
+     "id": "notion",
+     "answers": 16
+    },
+    {
+     "id": "trello",
+     "answers": 16
+    },
+    {
+     "id": "jira",
+     "answers": 12
+    },
+    {
+     "id": "monday",
+     "answers": 11
+    },
+    {
+     "id": "linear",
+     "answers": 6
+    },
+    {
+     "id": "canva",
+     "answers": 1
+    },
+    {
+     "id": "chatgpt",
+     "answers": 1
+    },
+    {
+     "id": "claude",
+     "answers": 1
+    },
+    {
+     "id": "github",
+     "answers": 1
+    },
+    {
+     "id": "miro",
+     "answers": 1
+    }
+   ],
+   "questions": [
+    {
+     "slug": "productivity-projects-best-general-2",
+     "text": "간트 차트로 일정 관리하기 좋은 프로젝트 관리 툴 추천해 줘",
+     "answers": 6
+    },
+    {
+     "slug": "project-management-tools-ko",
+     "text": "가장 좋은 프로젝트 관리 도구는?",
+     "answers": 6
+    },
+    {
+     "slug": "project-management-tools-offer-value-tight-budget-ko",
+     "text": "예산이 적을 때 쓰기 좋은 가성비 프로젝트 관리 도구는?",
+     "answers": 6
+    },
+    {
+     "slug": "project-management-tools-small-teams-ko",
+     "text": "소규모 팀에 가장 잘 맞는 프로젝트 관리 도구는?",
+     "answers": 5
+    },
+    {
+     "slug": "productivity-best-general-3",
+     "text": "회사에서 쓰기 좋은 협업툴 추천해 줘",
+     "answers": 2
+    },
+    {
+     "slug": "ai-assistants-everyday-tasks-ko",
+     "text": "일상 업무에 가장 좋은 AI 어시스턴트는?",
+     "answers": 1
+    }
+   ]
+  },
+  "monday": {
+   "answers": 12,
+   "risk_answers": 0,
+   "together": [
+    {
+     "id": "asana",
+     "answers": 12
+    },
+    {
+     "id": "clickup",
+     "answers": 11
+    },
+    {
+     "id": "notion",
+     "answers": 9
+    },
+    {
+     "id": "jira",
+     "answers": 8
+    },
+    {
+     "id": "trello",
+     "answers": 7
+    },
+    {
+     "id": "linear",
+     "answers": 3
+    },
+    {
+     "id": "canva",
+     "answers": 1
+    },
+    {
+     "id": "confluence",
+     "answers": 1
+    },
+    {
+     "id": "miro",
+     "answers": 1
+    }
+   ],
+   "questions": [
+    {
+     "slug": "project-management-tools-ko",
+     "text": "가장 좋은 프로젝트 관리 도구는?",
+     "answers": 4
+    },
+    {
+     "slug": "productivity-projects-best-general-2",
+     "text": "간트 차트로 일정 관리하기 좋은 프로젝트 관리 툴 추천해 줘",
+     "answers": 3
+    },
+    {
+     "slug": "project-management-tools-small-teams-ko",
+     "text": "소규모 팀에 가장 잘 맞는 프로젝트 관리 도구는?",
+     "answers": 3
+    },
+    {
+     "slug": "productivity-best-general-3",
+     "text": "회사에서 쓰기 좋은 협업툴 추천해 줘",
+     "answers": 2
+    }
+   ]
+  },
+  "linear": {
+   "answers": 11,
+   "risk_answers": 1,
+   "together": [
+    {
+     "id": "jira",
+     "answers": 10
+    },
+    {
+     "id": "asana",
+     "answers": 7
+    },
+    {
+     "id": "notion",
+     "answers": 7
+    },
+    {
+     "id": "trello",
+     "answers": 7
+    },
+    {
+     "id": "clickup",
+     "answers": 6
+    },
+    {
+     "id": "github",
+     "answers": 5
+    },
+    {
+     "id": "monday",
+     "answers": 3
+    }
+   ],
+   "questions": [
+    {
+     "slug": "productivity-projects-best-general",
+     "text": "개발팀 이슈 관리 툴은 뭐가 좋아?",
+     "answers": 5
+    },
+    {
+     "slug": "project-management-tools-small-teams-ko",
+     "text": "소규모 팀에 가장 잘 맞는 프로젝트 관리 도구는?",
+     "answers": 4
+    },
+    {
+     "slug": "project-management-tools-ko",
+     "text": "가장 좋은 프로젝트 관리 도구는?",
+     "answers": 2
+    }
+   ]
+  },
+  "github-copilot": {
+   "answers": 19,
+   "risk_answers": 0,
+   "together": [
+    {
+     "id": "cursor",
+     "answers": 16
+    },
+    {
+     "id": "claude-code",
+     "answers": 13
+    },
+    {
+     "id": "claude",
+     "answers": 4
+    },
+    {
+     "id": "chatgpt",
+     "answers": 2
+    },
+    {
+     "id": "github",
+     "answers": 1
+    },
+    {
+     "id": "notion",
+     "answers": 1
+    }
+   ],
+   "questions": [
+    {
+     "slug": "ai-coding-assistants-developers-ko",
+     "text": "개발자에게 가장 좋은 AI 코딩 어시스턴트는?",
+     "answers": 6
+    },
+    {
+     "slug": "ai-coding-best-general",
+     "text": "무료로 쓸 수 있는 AI 코딩 도구 추천해 줘",
+     "answers": 6
+    },
+    {
+     "slug": "ai-tools-code-generation-review-ko",
+     "text": "코드 생성과 리뷰에 가장 좋은 AI 도구는?",
+     "answers": 6
+    },
+    {
+     "slug": "ai-assistants-businesses-ko",
+     "text": "기업용으로 가장 좋은 AI 어시스턴트는?",
+     "answers": 1
+    }
+   ]
+  },
+  "github": {
+   "answers": 8,
+   "risk_answers": 1,
+   "together": [
+    {
+     "id": "jira",
+     "answers": 6
+    },
+    {
+     "id": "linear",
+     "answers": 5
+    },
+    {
+     "id": "notion",
+     "answers": 4
+    },
+    {
+     "id": "airtable",
+     "answers": 1
+    },
+    {
+     "id": "asana",
+     "answers": 1
+    },
+    {
+     "id": "bubble",
+     "answers": 1
+    },
+    {
+     "id": "claude-code",
+     "answers": 1
+    },
+    {
+     "id": "clickup",
+     "answers": 1
+    },
+    {
+     "id": "cursor",
+     "answers": 1
+    },
+    {
+     "id": "github-copilot",
+     "answers": 1
+    },
+    {
+     "id": "lovable",
+     "answers": 1
+    },
+    {
+     "id": "trello",
+     "answers": 1
+    },
+    {
+     "id": "webflow",
+     "answers": 1
+    }
+   ],
+   "questions": [
+    {
+     "slug": "productivity-projects-best-general",
+     "text": "개발팀 이슈 관리 툴은 뭐가 좋아?",
+     "answers": 5
+    },
+    {
+     "slug": "ai-tools-code-generation-review-ko",
+     "text": "코드 생성과 리뷰에 가장 좋은 AI 도구는?",
+     "answers": 1
+    },
+    {
+     "slug": "no-code-platforms-non-technical-founders-ko",
+     "text": "개발 지식이 없는 창업자에게 가장 좋은 노코드 플랫폼은?",
+     "answers": 1
+    },
+    {
+     "slug": "project-management-tools-small-teams-ko",
+     "text": "소규모 팀에 가장 잘 맞는 프로젝트 관리 도구는?",
+     "answers": 1
+    }
+   ]
+  },
+  "cursor": {
+   "answers": 16,
+   "risk_answers": 0,
+   "together": [
+    {
+     "id": "github-copilot",
+     "answers": 16
+    },
+    {
+     "id": "claude-code",
+     "answers": 12
+    },
+    {
+     "id": "claude",
+     "answers": 2
+    },
+    {
+     "id": "github",
+     "answers": 1
+    }
+   ],
+   "questions": [
+    {
+     "slug": "ai-coding-assistants-developers-ko",
+     "text": "개발자에게 가장 좋은 AI 코딩 어시스턴트는?",
+     "answers": 6
+    },
+    {
+     "slug": "ai-tools-code-generation-review-ko",
+     "text": "코드 생성과 리뷰에 가장 좋은 AI 도구는?",
+     "answers": 6
+    },
+    {
+     "slug": "ai-coding-best-general",
+     "text": "무료로 쓸 수 있는 AI 코딩 도구 추천해 줘",
+     "answers": 4
+    }
+   ]
+  },
+  "claude-code": {
+   "answers": 13,
+   "risk_answers": 0,
+   "together": [
+    {
+     "id": "github-copilot",
+     "answers": 13
+    },
+    {
+     "id": "cursor",
+     "answers": 12
+    },
+    {
+     "id": "github",
+     "answers": 1
+    }
+   ],
+   "questions": [
+    {
+     "slug": "ai-coding-assistants-developers-ko",
+     "text": "개발자에게 가장 좋은 AI 코딩 어시스턴트는?",
+     "answers": 6
+    },
+    {
+     "slug": "ai-tools-code-generation-review-ko",
+     "text": "코드 생성과 리뷰에 가장 좋은 AI 도구는?",
+     "answers": 6
+    },
+    {
+     "slug": "ai-coding-best-general",
+     "text": "무료로 쓸 수 있는 AI 코딩 도구 추천해 줘",
+     "answers": 1
+    }
+   ]
+  },
+  "claude": {
+   "answers": 34,
+   "risk_answers": 0,
+   "together": [
+    {
+     "id": "chatgpt",
+     "answers": 31
+    },
+    {
+     "id": "perplexity",
+     "answers": 20
+    },
+    {
+     "id": "github-copilot",
+     "answers": 4
+    },
+    {
+     "id": "cursor",
+     "answers": 2
+    },
+    {
+     "id": "notion",
+     "answers": 2
+    },
+    {
+     "id": "clickup",
+     "answers": 1
+    },
+    {
+     "id": "lovable",
+     "answers": 1
+    }
+   ],
+   "questions": [
+    {
+     "slug": "ai-assistants-best-general",
+     "text": "한국어 잘하는 AI 챗봇 추천해 줘",
+     "answers": 6
+    },
+    {
+     "slug": "ai-assistants-best-general-2",
+     "text": "무료로 쓸 수 있는 AI 챗봇 뭐가 좋아?",
+     "answers": 6
+    },
+    {
+     "slug": "ai-assistants-everyday-tasks-ko",
+     "text": "일상 업무에 가장 좋은 AI 어시스턴트는?",
+     "answers": 6
+    },
+    {
+     "slug": "ai-chatbots-research-writing-ko",
+     "text": "리서치와 글쓰기에 가장 좋은 AI 챗봇은?",
+     "answers": 6
+    },
+    {
+     "slug": "ai-assistants-businesses-ko",
+     "text": "기업용으로 가장 좋은 AI 어시스턴트는?",
+     "answers": 4
+    },
+    {
+     "slug": "ai-coding-best-general",
+     "text": "무료로 쓸 수 있는 AI 코딩 도구 추천해 줘",
+     "answers": 3
+    },
+    {
+     "slug": "ai-assistants-best-general-4",
+     "text": "스마트폰 AI 비서 앱 뭐가 쓸 만해?",
+     "answers": 2
+    },
+    {
+     "slug": "development-nocode-best-general",
+     "text": "코딩 몰라도 AI로 앱 만들 수 있는 툴 추천해 줘",
+     "answers": 1
+    }
+   ]
+  },
+  "chatgpt": {
+   "answers": 35,
+   "risk_answers": 0,
+   "together": [
+    {
+     "id": "claude",
+     "answers": 31
+    },
+    {
+     "id": "perplexity",
+     "answers": 22
+    },
+    {
+     "id": "github-copilot",
+     "answers": 2
+    },
+    {
+     "id": "notion",
+     "answers": 2
+    },
+    {
+     "id": "clickup",
+     "answers": 1
+    }
+   ],
+   "questions": [
+    {
+     "slug": "ai-assistants-best-general",
+     "text": "한국어 잘하는 AI 챗봇 추천해 줘",
+     "answers": 6
+    },
+    {
+     "slug": "ai-assistants-best-general-2",
+     "text": "무료로 쓸 수 있는 AI 챗봇 뭐가 좋아?",
+     "answers": 6
+    },
+    {
+     "slug": "ai-assistants-businesses-ko",
+     "text": "기업용으로 가장 좋은 AI 어시스턴트는?",
+     "answers": 6
+    },
+    {
+     "slug": "ai-assistants-everyday-tasks-ko",
+     "text": "일상 업무에 가장 좋은 AI 어시스턴트는?",
+     "answers": 6
+    },
+    {
+     "slug": "ai-chatbots-research-writing-ko",
+     "text": "리서치와 글쓰기에 가장 좋은 AI 챗봇은?",
+     "answers": 6
+    },
+    {
+     "slug": "ai-assistants-best-general-4",
+     "text": "스마트폰 AI 비서 앱 뭐가 쓸 만해?",
+     "answers": 4
+    },
+    {
+     "slug": "ai-coding-best-general",
+     "text": "무료로 쓸 수 있는 AI 코딩 도구 추천해 줘",
+     "answers": 1
+    }
+   ]
+  },
+  "perplexity": {
+   "answers": 23,
+   "risk_answers": 0,
+   "together": [
+    {
+     "id": "chatgpt",
+     "answers": 22
+    },
+    {
+     "id": "claude",
+     "answers": 20
+    },
+    {
+     "id": "notion",
+     "answers": 1
+    }
+   ],
+   "questions": [
+    {
+     "slug": "ai-chatbots-research-writing-ko",
+     "text": "리서치와 글쓰기에 가장 좋은 AI 챗봇은?",
+     "answers": 6
+    },
+    {
+     "slug": "ai-assistants-best-general-4",
+     "text": "스마트폰 AI 비서 앱 뭐가 쓸 만해?",
+     "answers": 5
+    },
+    {
+     "slug": "ai-assistants-best-general-2",
+     "text": "무료로 쓸 수 있는 AI 챗봇 뭐가 좋아?",
+     "answers": 4
+    },
+    {
+     "slug": "ai-assistants-best-general",
+     "text": "한국어 잘하는 AI 챗봇 추천해 줘",
+     "answers": 3
+    },
+    {
+     "slug": "ai-assistants-everyday-tasks-ko",
+     "text": "일상 업무에 가장 좋은 AI 어시스턴트는?",
+     "answers": 3
+    },
+    {
+     "slug": "ai-assistants-businesses-ko",
+     "text": "기업용으로 가장 좋은 AI 어시스턴트는?",
+     "answers": 2
+    }
+   ]
+  },
+  "bubble": {
+   "answers": 14,
+   "risk_answers": 0,
+   "together": [
+    {
+     "id": "lovable",
+     "answers": 6
+    },
+    {
+     "id": "airtable",
+     "answers": 3
+    },
+    {
+     "id": "webflow",
+     "answers": 3
+    },
+    {
+     "id": "github",
+     "answers": 1
+    },
+    {
+     "id": "notion",
+     "answers": 1
+    },
+    {
+     "id": "supabase",
+     "answers": 1
+    }
+   ],
+   "questions": [
+    {
+     "slug": "no-code-platforms-non-technical-founders-ko",
+     "text": "개발 지식이 없는 창업자에게 가장 좋은 노코드 플랫폼은?",
+     "answers": 6
+    },
+    {
+     "slug": "no-code-low-code-platforms-ko",
+     "text": "가장 좋은 노코드나 로우코드 플랫폼은?",
+     "answers": 5
+    },
+    {
+     "slug": "development-nocode-best-general",
+     "text": "코딩 몰라도 AI로 앱 만들 수 있는 툴 추천해 줘",
+     "answers": 3
+    }
+   ]
+  },
+  "lovable": {
+   "answers": 9,
+   "risk_answers": 0,
+   "together": [
+    {
+     "id": "bubble",
+     "answers": 6
+    },
+    {
+     "id": "airtable",
+     "answers": 2
+    },
+    {
+     "id": "webflow",
+     "answers": 2
+    },
+    {
+     "id": "claude",
+     "answers": 1
+    },
+    {
+     "id": "github",
+     "answers": 1
+    },
+    {
+     "id": "supabase",
+     "answers": 1
+    }
+   ],
+   "questions": [
+    {
+     "slug": "development-nocode-best-general",
+     "text": "코딩 몰라도 AI로 앱 만들 수 있는 툴 추천해 줘",
+     "answers": 5
+    },
+    {
+     "slug": "no-code-low-code-platforms-ko",
+     "text": "가장 좋은 노코드나 로우코드 플랫폼은?",
+     "answers": 2
+    },
+    {
+     "slug": "no-code-platforms-non-technical-founders-ko",
+     "text": "개발 지식이 없는 창업자에게 가장 좋은 노코드 플랫폼은?",
+     "answers": 2
+    }
+   ]
+  },
+  "webflow": {
+   "answers": 3,
+   "risk_answers": 0,
+   "together": [
+    {
+     "id": "bubble",
+     "answers": 3
+    },
+    {
+     "id": "lovable",
+     "answers": 2
+    },
+    {
+     "id": "airtable",
+     "answers": 1
+    },
+    {
+     "id": "github",
+     "answers": 1
+    }
+   ],
+   "questions": [
+    {
+     "slug": "no-code-low-code-platforms-ko",
+     "text": "가장 좋은 노코드나 로우코드 플랫폼은?",
+     "answers": 2
+    },
+    {
+     "slug": "no-code-platforms-non-technical-founders-ko",
+     "text": "개발 지식이 없는 창업자에게 가장 좋은 노코드 플랫폼은?",
+     "answers": 1
+    }
+   ]
+  },
+  "airtable": {
+   "answers": 3,
+   "risk_answers": 0,
+   "together": [
+    {
+     "id": "bubble",
+     "answers": 3
+    },
+    {
+     "id": "lovable",
+     "answers": 2
+    },
+    {
+     "id": "github",
+     "answers": 1
+    },
+    {
+     "id": "webflow",
+     "answers": 1
+    }
+   ],
+   "questions": [
+    {
+     "slug": "no-code-platforms-non-technical-founders-ko",
+     "text": "개발 지식이 없는 창업자에게 가장 좋은 노코드 플랫폼은?",
+     "answers": 3
+    }
+   ]
+  },
+  "miro": {
+   "answers": 7,
+   "risk_answers": 0,
+   "together": [
+    {
+     "id": "canva",
+     "answers": 3
+    },
+    {
+     "id": "asana",
+     "answers": 1
+    },
+    {
+     "id": "clickup",
+     "answers": 1
+    },
+    {
+     "id": "monday",
+     "answers": 1
+    },
+    {
+     "id": "notion",
+     "answers": 1
+    },
+    {
+     "id": "trello",
+     "answers": 1
+    }
+   ],
+   "questions": [
+    {
+     "slug": "productivity-groupware-best-general-5",
+     "text": "온라인 화이트보드로 같이 회의하기 좋은 툴 추천해 줘",
+     "answers": 6
+    },
+    {
+     "slug": "productivity-best-general-3",
+     "text": "회사에서 쓰기 좋은 협업툴 추천해 줘",
+     "answers": 1
+    }
+   ]
+  },
+  "figma": {
+   "answers": 1,
+   "risk_answers": 0,
+   "together": [],
+   "questions": [
+    {
+     "slug": "development-nocode-best-general",
+     "text": "코딩 몰라도 AI로 앱 만들 수 있는 툴 추천해 줘",
+     "answers": 1
+    }
+   ]
+  },
+  "canva": {
+   "answers": 4,
+   "risk_answers": 0,
+   "together": [
+    {
+     "id": "miro",
+     "answers": 3
+    },
+    {
+     "id": "asana",
+     "answers": 1
+    },
+    {
+     "id": "clickup",
+     "answers": 1
+    },
+    {
+     "id": "jira",
+     "answers": 1
+    },
+    {
+     "id": "monday",
+     "answers": 1
+    }
+   ],
+   "questions": [
+    {
+     "slug": "productivity-groupware-best-general-5",
+     "text": "온라인 화이트보드로 같이 회의하기 좋은 툴 추천해 줘",
+     "answers": 3
+    },
+    {
+     "slug": "productivity-projects-best-general-2",
+     "text": "간트 차트로 일정 관리하기 좋은 프로젝트 관리 툴 추천해 줘",
+     "answers": 1
+    }
+   ]
+  },
+  "supabase": {
+   "answers": 1,
+   "risk_answers": 0,
+   "together": [
+    {
+     "id": "bubble",
+     "answers": 1
+    },
+    {
+     "id": "lovable",
+     "answers": 1
+    }
+   ],
+   "questions": [
+    {
+     "slug": "development-nocode-best-general",
+     "text": "코딩 몰라도 AI로 앱 만들 수 있는 툴 추천해 줘",
+     "answers": 1
+    }
+   ]
+  }
+ }
+}

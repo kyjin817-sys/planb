@@ -49,6 +49,12 @@ def outages(con, tool, impacts=SERIOUS):
     return rows[::-1]
 
 
+def excluded(con, tool, impacts=SERIOUS):
+    """시작이나 끝이 불분명하거나 72시간 넘게 열려 재현에서 뺀 공지 수 (진행 중 포함)."""
+    q = ",".join("?" * len(impacts))
+    return len(_rows(con, tool, f"impact IN ({q})", impacts)[0]) - len(outages(con, tool, impacts))
+
+
 def replay(con, primary, others, impacts=SERIOUS, now=None):
     """주 도구의 장애마다 다른 도구의 당시 상태를 붙인다. 인과관계는 주장하지 않는다."""
     return [(r, {o["id"]: state(con, o, r["started"], r["ended"], now)[0] for o in others})

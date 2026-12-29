@@ -180,3 +180,16 @@ def test_history_round_trip(con, tmp_path):
     for t in ("incidents", "coverage", "feed_quality"):
         q = f"SELECT * FROM {t} ORDER BY 1,2"
         assert [tuple(x) for x in con.execute(q)] == [tuple(x) for x in again.execute(q)]
+
+
+def test_dataset_reports_excluded_and_keeps_states(con):
+    from planb.build import dataset
+    a = [raw("1", T0, T0 + 3600), raw("long", T0 + DAY, T0 + 5 * DAY)]
+    save(con, "a", a, T0 + 10 * DAY)
+    svc = [{**tool("a"), "name": "A", "company": "X", "status_host": "a.test"},
+           {**tool("b"), "name": "B", "company": "X", "status_host": "b.test"}]
+    rec = {"week": "2026-12-27", "tools": {"a": {"answers": 9, "risk_answers": 0, "questions": [],
+                                                  "together": [{"id": "b", "answers": 3}]}}}
+    t = dataset(con, svc, rec, T0 + 10 * DAY)["tools"][0]
+    assert (len(t["outages"]), t["excluded"]) == (1, 1)
+    assert t["outages"][0]["lanes"][0]["state"] == r.UNAVAILABLE and t["together"][0]["same"]

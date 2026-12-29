@@ -14,6 +14,14 @@ GENRANK_API_KEY=... .venv/bin/python -m planb.genrank
 .venv/bin/python -m planb.report notion github
 ```
 
+추천 집계와 화면:
+
+```bash
+.venv/bin/python -m planb.recommend        # GenRank 원문에서 공개용 집계만 추출
+.venv/bin/python -m planb.build            # dist/에 정적 사이트 생성
+python3 -m http.server -d dist
+```
+
 ## 상태 판정
 
 | 상태 | 뜻 |

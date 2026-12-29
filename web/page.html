@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{{TITLE}}</title>
+<meta name="description" content="{{DESC}}">
+<link rel="canonical" href="{{URL}}">
+<meta property="og:title" content="{{TITLE}}">
+<meta property="og:description" content="{{DESC}}">
+<meta property="og:url" content="{{URL}}">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#ffcb05">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' fill='%23ffcb05'/%3E%3Cpath d='M1 5h4M11 5h4M1 11h14' stroke='%23102a43' stroke-width='2.4'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Do+Hyeon&family=Gothic+A1:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="{{ROOT}}style.css">
+<script type="application/ld+json">{{LD}}</script>
+</head>
+<body data-root="{{ROOT}}">
+<header class="notice">
+  <div class="wrap">
+    <a class="brand" href="{{ROOT}}./">플랜B</a>
+    <h1>{{H1}}</h1>
+    <p class="lead">실제 있었던 장애를 내 마감에 맞춰 다시 돌려 보고, AI가 함께 추천한 도구는 그때 어땠는지 확인하세요.</p>
+    <form id="form" hidden>
+      <label>쓰는 도구<select id="tool">{{OPTIONS}}</select></label>
+      <label>마감까지 남은 시간<select id="hours"><option value="1">1시간</option><option value="3" selected>3시간</option><option value="6">6시간</option><option value="12">12시간</option></select></label>
+    </form>
+  </div>
+</header>
+<main class="wrap">
+  <section id="replay" hidden aria-live="polite">
+    <h2 id="verdict"></h2>
+    <p id="excluded"></p>
+    <label class="pick">다시 돌려 볼 장애<select id="outage"></select></label>
+    <div id="map"></div>
+    <ul class="key" aria-label="선 모양 설명">
+      <li><i class="k-no_notice"></i>공지된 장애 없음</li><li><i class="k-incident"></i>장애 공지 있음</li>
+      <li><i class="k-outside_window"></i>기록 기간 밖</li><li><i class="k-unavailable"></i>확인 불가</li>
+    </ul>
+  </section>
+  <section><h2 id="all">{{NAME}} 장애 기록 모두 보기</h2><div id="table">{{TABLE}}</div></section>
+  <div id="sources">{{SOURCES}}</div>
+  <nav aria-label="다른 도구"><h2>다른 도구 보기</h2><ul>{{LINKS}}</ul></nav>
+</main>
+<footer class="wrap"><p>추천 자료 출처 <a href="https://www.genrank.com/ko-kr">GenRank.com</a>. 추천 순위는 품질 순위가 아닙니다. <a href="https://github.com/kyjin817-sys/planb">코드와 계산 방법</a></p></footer>
+<script type="application/json" id="data">{{DATA}}</script>
+<script src="{{ROOT}}app.js"></script>
+</body>
+</html>
