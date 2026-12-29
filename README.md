@@ -1,8 +1,25 @@
-# 플랜B
+# 플랜B: 제출 16분 전, 노션이 안 열립니다
 
-AI가 추천한 도구는, 내 도구가 멈췄던 그 시간에 실제로 대안이 될 수 있었을까?
+2026년 10월 23일 낮 12시 38분, 노션이 실제로 16분 동안 멈췄다. 그 시간을 1분으로 줄여 겪어 보는 훈련이다. 조별과제 제출 전날 밤, 자료를 노션에만 둔 조원이 연다.
 
 GenRank.com 개발·영상 공모전 2027 개발 트랙 출품작 (개발 중).
+
+1. [훈련 시작]을 누르면 연습용 문서가 멈추고 노션의 실제 공지가 당시 시각대로 도착한다.
+2. 내 기기에서 발표 자료 사본을 진짜로 찾아 연다. 파일 이름과 저장한 날짜만 브라우저 안에서 읽고 보내지 않는다.
+3. AI가 노션과 함께 꺼낸 문서 도구 중 옮겨 쓸 곳을 정한다.
+4. 못 한 일이 오늘 밤 할 일로 남고, 조원에게 훈련을 보내거나 제출 하루 전 알림을 달력에 넣는다.
+
+**찾은 사실**: 노션이 나온 AI 답변 126개(측정 주 2026-12-06~12-27) 중 노션이 멈출 수 있다고 알려 준 답은 0개, 백업이나 내보내기를 확인하라고 한 답은 2개다. 관련 낱말로 찾은 문장을 읽고 셌다. 답변 수가 바뀌면 `planb/drill.py`가 멈추고 다시 읽으라고 알린다.
+
+## 쓴 GenRank.com API
+
+| 경로 | 쓰는 곳 | 화면 |
+|---|---|---|
+| `GET /api/v2/categories/{key}/questions` | `planb/genrank.py` | 물은 질문 목록 |
+| `GET /api/v2/questions/results` | `planb/genrank.py` | 함께 추천된 도구 (도구별 장애 기록) |
+| `GET /api/v2/questions/{slug}/results?week=` | 4주치 수집 | 126개 중 0개, 옮겨 쓸 문서 도구 |
+
+키는 환경 변수 `GENRANK_API_KEY`로만 읽고 화면과 저장소에 두지 않는다. 받은 응답은 저장해 두고 화면은 집계만 쓴다.
 
 ## 실행
 
@@ -18,6 +35,7 @@ GENRANK_API_KEY=... .venv/bin/python -m planb.genrank
 
 ```bash
 .venv/bin/python -m planb.recommend        # GenRank 원문에서 공개용 집계만 추출
+.venv/bin/python -m planb.drill            # 노션 훈련에 쓸 4주치 집계
 .venv/bin/python -m planb.build            # dist/에 정적 사이트 생성
 python3 -m http.server -d dist
 ```

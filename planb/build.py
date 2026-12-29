@@ -55,7 +55,7 @@ def dataset(con, svc, rec, now=None):
         tools.append({
             "id": s["id"], "name": s["name"], "status": f"https://{s['status_host']}",
             "since": kst(first, "%Y-%m-%d") if first else None, "warn": WARN.get(warn.get(s["source"])),
-            "excluded": r.excluded(con, s), "answers": g["answers"], "risk": g["risk_answers"], "questions": g["questions"][:4],
+            "excluded": r.excluded(con, s), "slug": g["slug"], "answers": g["answers"], "risk": g["risk_answers"], "questions": g["questions"][:4],
             "together": [{**t, "name": by[t["id"]]["name"], "same": by[t["id"]]["company"] == s["company"],
                           "warn": WARN.get(warn.get(by[t["id"]]["source"]))} for t in together],
             "outages": items})
@@ -63,7 +63,7 @@ def dataset(con, svc, rec, now=None):
 
 
 def table(t):
-    head = "".join(f"<th scope=col>{e(x['name'])}</th>" for x in t["together"])
+    head = "".join(f"<th scope=col><a href='{GENRANK}/e/{e(x['slug'])}'>{e(x['name'])}</a></th>" for x in t["together"])
     rows = "".join(
         f"<tr><th scope=row>{o['when']}<span>{e(o['name'])}</span></th><td>{length(o['sec'])}</td>"
         + "".join(f"<td class='s-{l['state']}'>{LABEL[l['state']]}</td>" for l in o["lanes"]) + "</tr>"
@@ -78,7 +78,7 @@ def sources(t, week):
             else "이 답변 중 장애나 가동률을 언급한 것은 없었습니다.")
     warn = f"<p>{t['warn']}</p>" if t["warn"] else ""
     since = f"{t['since']} 이후 기록을 봅니다." if t["since"] else ""
-    return (f"<section class=sources><h2>어디서 온 기록인가요?</h2><div><h3>AI 추천</h3><p>{week} 주 측정에서 {e(t['name'])} 이름이 나온 "
+    return (f"<section class=sources><h2>어디서 온 기록인가요?</h2><div><h3>AI 추천</h3><p>{week} 주 측정에서 <a href='{GENRANK}/e/{e(t['slug'])}'>{e(t['name'])}</a> 이름이 나온 "
             f"AI 답변은 {t['answers']}개입니다. 거기서 함께 나온 도구를 보여 줍니다. {risk} 키워드로 센 값입니다.</p><ul>{qs}</ul>"
             f"<p>출처: <a href='{GENRANK}'>GenRank.com</a>. 함께 추천됐다고 기능이 같은 것은 아닙니다.</p></div>"
             f"<div><h3>장애 기록</h3><p><a href='{t['status']}'>{e(t['name'])} 공식 상태 페이지</a>에 회사가 직접 올린 공지입니다. "
@@ -99,11 +99,43 @@ def page(data, t, base, root, home):
     body = (WEB / "page.html").read_text("utf-8")
     h1 = "마감 전에 쓰던 도구가 멈춘다면" if home else f"마감 전에 {e(t['name'])} 장애가 난다면"
     for k, v in {"TITLE": e(title), "DESC": e(desc), "URL": base + path, "ROOT": root, "H1": h1, "OPTIONS": opts,
-                 "TABLE": table(t), "SOURCES": sources(t, data["week"]), "LINKS": links, "NAME": e(t["name"]),
+                 "TABLE": table(t), "SOURCES": sources(t, data["week"]), "LINKS": links, "NAME": e(t["name"]), "OG": f"{base}og/{t['id']}.png",
                  "LD": json.dumps(ld, ensure_ascii=False).replace("<", "\\u003c"),
                  "DATA": json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("<", "\\u003c")}.items():
         body = body.replace("{{" + k + "}}", v)
     return body
+
+
+NOTICES = [  # 원문: 노션 상태 페이지, 2026-10-23 "Users unable to access Notion"
+    (1792726699, "노션에 로그인하거나 페이지를 여는 데 문제가 있습니다. 조사하고 있습니다."),
+    (1792727689, "이제 로그인과 페이지 열기가 돌아왔을 것입니다. 안정적인지 지켜보고 있습니다."),
+    (1792737870, "문제가 해결됐습니다. 로그인, 페이지 열기, 편집이 모두 정상입니다.")]
+
+
+def drill_page(data, d, base):
+    first, last = d["weeks"][0][0], d["weeks"][-1][0]
+    span = f"측정 주 {first}~{last}"
+    tools = "".join(
+        f"<div><span><b>{e(t['name'])}</b><small><a href='{GENRANK}/e/{e(t['slug'])}'>AI 답 {d['wiki_answers']}개 중 {t['answers']}개가 언급</a><br>"
+        f"{'그 16분 동안 ' + LABEL[t['state']] if t['tracked'] else '그때의 장애 기록은 확인하지 못함'}</small></span>"
+        f"<button type=button data-tool='{e(t['name'])}'>여기로</button></div>" for t in d["tools"])
+    q0 = next(q for q in d["questions"] if q["slug"] == "productivity-groupware-best-general-4")
+    src = f"질문: <a href='{GENRANK}/q/{q0['slug']}'>{e(q0['text'])}</a> ({span}, 출처 GenRank.com). ‘공지된 장애 없음’은 정상이었다는 뜻이 아닙니다."
+    qs = "".join(f"<li><a href='{GENRANK}/q/{q['slug']}'>{e(q['text'])}</a> {q['answers']}개</li>" for q in d["questions"][:6])
+    body = (f"<p>AI 6곳에 도구를 추천해 달라고 물은 답변 중 <a href='{GENRANK}/e/notion-2'>노션</a>이 나온 {d['answers']}개를 확인했습니다. "
+            f"문서를 백업하거나 내보낼 수 있는지 보라고 한 답은 {d['advised_backup']}개였습니다.</p><ul>{qs}</ul>"
+            f"<p>{span}, 출처 GenRank.com. 관련 낱말로 찾은 문장을 읽고 셌습니다({d['checked']}). 장애를 물은 질문이 아니므로 AI가 모른다는 뜻은 아닙니다.</p>")
+    notices = "".join(f"<li><b>{kst(t, '%H:%M')}</b><span>{e(x)}</span></li>" for t, x in NOTICES)
+    links = "".join(f"<li><a href='t/{x['id']}/'>{e(x['name'])}</a></li>" for x in data["tools"])
+    ld = {"@context": "https://schema.org", "@type": "WebApplication", "name": "플랜B: 노션이 멈춘 16분 훈련", "url": base,
+          "applicationCategory": "EducationalApplication", "operatingSystem": "Web", "inLanguage": "ko"}
+    payload = {"start": d["start"], "eased": d["eased"], "notices": [{"at": t, "ko": x} for t, x in NOTICES]}
+    out = (WEB / "drill.html").read_text("utf-8")
+    for k, v in {"URL": base, "TOOLS": tools, "TOOLSRC": src, "FACT": f"노션이 나온 AI 답변 {d['answers']}개 중, 멈출 수 있다고 알려 준 답은 {d['warned_outage']}개",
+                 "FACTBODY": body, "NOTICES": notices, "LINKS": links, "LD": json.dumps(ld, ensure_ascii=False),
+                 "DATA": json.dumps(payload, ensure_ascii=False).replace("<", "\\u003c")}.items():
+        out = out.replace("{{" + k + "}}", v)
+    return out
 
 
 def main(base="https://kyjin817-sys.github.io/planb/"):
@@ -111,10 +143,11 @@ def main(base="https://kyjin817-sys.github.io/planb/"):
     data = dataset(con, services(), json.loads((ROOT / "history" / "recommend.json").read_text("utf-8")))
     shutil.rmtree(DIST, ignore_errors=True)
     DIST.mkdir()
-    for f in ("style.css", "app.js"):
+    for f in ("style.css", "app.js", "drill.css", "drill.js"):
         shutil.copy(WEB / f, DIST / f)
-    first = next((t for t in data["tools"] if t["id"] == "notion"), data["tools"][0])
-    (DIST / "index.html").write_text(page(data, first, base, "", True), "utf-8")
+    shutil.copytree(WEB / "og", DIST / "og")
+    drill = json.loads((ROOT / "history" / "drill.json").read_text("utf-8"))
+    (DIST / "index.html").write_text(drill_page(data, drill, base), "utf-8")
     for t in data["tools"]:
         d = DIST / "t" / t["id"]
         d.mkdir(parents=True)

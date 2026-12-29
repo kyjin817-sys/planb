@@ -3,63 +3,78 @@
  "answers": 144,
  "tools": {
   "notion": {
+   "slug": "notion-2",
    "answers": 32,
    "risk_answers": 1,
    "together": [
     {
      "id": "asana",
+     "slug": "asana-2",
      "answers": 17
     },
     {
      "id": "clickup",
+     "slug": "clickup-2",
      "answers": 16
     },
     {
      "id": "trello",
+     "slug": "trello-2",
      "answers": 14
     },
     {
      "id": "jira",
+     "slug": "jira-2",
      "answers": 13
     },
     {
      "id": "monday",
+     "slug": "monday-com-2",
      "answers": 9
     },
     {
      "id": "confluence",
+     "slug": "confluence-2",
      "answers": 7
     },
     {
      "id": "linear",
+     "slug": "linear-2",
      "answers": 7
     },
     {
      "id": "github",
+     "slug": "github-issues",
      "answers": 4
     },
     {
      "id": "chatgpt",
+     "slug": "chatgpt-2",
      "answers": 2
     },
     {
      "id": "claude",
+     "slug": "claude-2",
      "answers": 2
     },
     {
      "id": "bubble",
+     "slug": "bubble-2",
      "answers": 1
     },
     {
      "id": "github-copilot",
+     "slug": "github-copilot-2",
      "answers": 1
     },
     {
      "id": "miro",
+     "slug": "miro-2",
      "answers": 1
     },
     {
      "id": "perplexity",
+     "slug": "perplexity-ai",
      "answers": 1
     }
    ],
@@ -117,47 +132,58 @@
    ]
   },
   "asana": {
+   "slug": "asana-2",
    "answers": 24,
    "risk_answers": 0,
    "together": [
     {
      "id": "clickup",
+     "slug": "clickup-2",
      "answers": 21
     },
     {
      "id": "notion",
+     "slug": "notion-2",
      "answers": 17
     },
     {
      "id": "trello",
+     "slug": "trello-2",
      "answers": 15
     },
     {
      "id": "jira",
+     "slug": "jira-2",
      "answers": 13
     },
     {
      "id": "monday",
+     "slug": "monday-com-2",
      "answers": 12
     },
     {
      "id": "linear",
+     "slug": "linear-2",
      "answers": 7
     },
     {
      "id": "canva",
+     "slug": "캔바-canva",
      "answers": 1
     },
     {
      "id": "confluence",
+     "slug": "confluence-2",
      "answers": 1
     },
     {
      "id": "github",
+     "slug": "github-issues",
      "answers": 1
     },
     {
      "id": "miro",
+     "slug": "miro-2",
      "answers": 1
     }
    ],
@@ -195,39 +221,48 @@
    ]
   },
   "trello": {
+   "slug": "trello-2",
    "answers": 18,
    "risk_answers": 0,
    "together": [
     {
      "id": "clickup",
+     "slug": "clickup-2",
      "answers": 16
     },
     {
      "id": "asana",
+     "slug": "asana-2",
      "answers": 15
     },
     {
      "id": "notion",
+     "slug": "notion-2",
      "answers": 14
     },
     {
      "id": "jira",
+     "slug": "jira-2",
      "answers": 10
     },
     {
      "id": "linear",
+     "slug": "linear-2",
      "answers": 7
     },
     {
      "id": "monday",
+     "slug": "monday-com-2",
      "answers": 7
     },
     {
      "id": "github",
+     "slug": "github-issues",
      "answers": 1
     },
     {
      "id": "miro",
+     "slug": "miro-2",
      "answers": 1
     }
    ],
@@ -260,43 +295,53 @@
    ]
   },
   "jira": {
+   "slug": "jira-2",
    "answers": 19,
    "risk_answers": 1,
    "together": [
     {
      "id": "asana",
+     "slug": "asana-2",
      "answers": 13
     },
     {
      "id": "notion",
+     "slug": "notion-2",
      "answers": 13
     },
     {
      "id": "clickup",
+     "slug": "clickup-2",
      "answers": 12
     },
     {
      "id": "linear",
+     "slug": "linear-2",
      "answers": 10
     },
     {
      "id": "trello",
+     "slug": "trello-2",
      "answers": 10
     },
     {
      "id": "monday",
+     "slug": "monday-com-2",
      "answers": 8
     },
     {
      "id": "github",
+     "slug": "github-issues",
      "answers": 6
     },
     {
      "id": "canva",
+     "slug": "캔바-canva",
      "answers": 1
     },
     {
      "id": "confluence",
+     "slug": "confluence-2",
      "answers": 1
     }
    ],
@@ -334,23 +379,28 @@
    ]
   },
   "confluence": {
+   "slug": "confluence-2",
    "answers": 7,
    "risk_answers": 0,
    "together": [
     {
      "id": "notion",
+     "slug": "notion-2",
      "answers": 7
     },
     {
      "id": "asana",
+     "slug": "asana-2",
      "answers": 1
     },
     {
      "id": "jira",
+     "slug": "jira-2",
      "answers": 1
     },
     {
      "id": "monday",
+     "slug": "monday-com-2",
      "answers": 1
     }
    ],
@@ -368,51 +418,63 @@
    ]
   },
   "clickup": {
+   "slug": "clickup-2",
    "answers": 26,
    "risk_answers": 0,
    "together": [
     {
      "id": "asana",
+     "slug": "asana-2",
      "answers": 21
     },
     {
      "id": "notion",
+     "slug": "notion-2",
      "answers": 16
     },
     {
      "id": "trello",
+     "slug": "trello-2",
      "answers": 16
     },
     {
      "id": "jira",
+     "slug": "jira-2",
      "answers": 12
     },
     {
      "id": "monday",
+     "slug": "monday-com-2",
      "answers": 11
     },
     {
      "id": "linear",
+     "slug": "linear-2",
      "answers": 6
     },
     {
      "id": "canva",
+     "slug": "캔바-canva",
      "answers": 1
     },
     {
      "id": "chatgpt",
+     "slug": "chatgpt-2",
      "answers": 1
     },
     {
      "id": "claude",
+     "slug": "claude-2",
      "answers": 1
     },
     {
      "id": "github",
+     "slug": "github-issues",
      "answers": 1
     },
     {
      "id": "miro",
+     "slug": "miro-2",
      "answers": 1
     }
    ],
@@ -450,43 +512,53 @@
    ]
   },
   "monday": {
+   "slug": "monday-com-2",
    "answers": 12,
    "risk_answers": 0,
    "together": [
     {
      "id": "asana",
+     "slug": "asana-2",
      "answers": 12
     },
     {
      "id": "clickup",
+     "slug": "clickup-2",
      "answers": 11
     },
     {
      "id": "notion",
+     "slug": "notion-2",
      "answers": 9
     },
     {
      "id": "jira",
+     "slug": "jira-2",
      "answers": 8
     },
     {
      "id": "trello",
+     "slug": "trello-2",
      "answers": 7
     },
     {
      "id": "linear",
+     "slug": "linear-2",
      "answers": 3
     },
     {
      "id": "canva",
+     "slug": "캔바-canva",
      "answers": 1
     },
     {
      "id": "confluence",
+     "slug": "confluence-2",
      "answers": 1
     },
     {
      "id": "miro",
+     "slug": "miro-2",
      "answers": 1
     }
    ],
@@ -514,35 +586,43 @@
    ]
   },
   "linear": {
+   "slug": "linear-2",
    "answers": 11,
    "risk_answers": 1,
    "together": [
     {
      "id": "jira",
+     "slug": "jira-2",
      "answers": 10
     },
     {
      "id": "asana",
+     "slug": "asana-2",
      "answers": 7
     },
     {
      "id": "notion",
+     "slug": "notion-2",
      "answers": 7
     },
     {
      "id": "trello",
+     "slug": "trello-2",
      "answers": 7
     },
     {
      "id": "clickup",
+     "slug": "clickup-2",
      "answers": 6
     },
     {
      "id": "github",
+     "slug": "github-issues",
      "answers": 5
     },
     {
      "id": "monday",
+     "slug": "monday-com-2",
      "answers": 3
     }
    ],
@@ -565,31 +645,38 @@
    ]
   },
   "github-copilot": {
+   "slug": "github-copilot-2",
    "answers": 19,
    "risk_answers": 0,
    "together": [
     {
      "id": "cursor",
+     "slug": "cursor-2",
      "answers": 16
     },
     {
      "id": "claude-code",
+     "slug": "claude-code-2",
      "answers": 13
     },
     {
      "id": "claude",
+     "slug": "claude-2",
      "answers": 4
     },
     {
      "id": "chatgpt",
+     "slug": "chatgpt-2",
      "answers": 2
     },
     {
      "id": "github",
+     "slug": "github-issues",
      "answers": 1
     },
     {
      "id": "notion",
+     "slug": "notion-2",
      "answers": 1
     }
    ],
@@ -617,59 +704,73 @@
    ]
   },
   "github": {
+   "slug": "github-issues",
    "answers": 8,
    "risk_answers": 1,
    "together": [
     {
      "id": "jira",
+     "slug": "jira-2",
      "answers": 6
     },
     {
      "id": "linear",
+     "slug": "linear-2",
      "answers": 5
     },
     {
      "id": "notion",
+     "slug": "notion-2",
      "answers": 4
     },
     {
      "id": "airtable",
+     "slug": "airtable-2",
      "answers": 1
     },
     {
      "id": "asana",
+     "slug": "asana-2",
      "answers": 1
     },
     {
      "id": "bubble",
+     "slug": "bubble-2",
      "answers": 1
     },
     {
      "id": "claude-code",
+     "slug": "claude-code-2",
      "answers": 1
     },
     {
      "id": "clickup",
+     "slug": "clickup-2",
      "answers": 1
     },
     {
      "id": "cursor",
+     "slug": "cursor-2",
      "answers": 1
     },
     {
      "id": "github-copilot",
+     "slug": "github-copilot-2",
      "answers": 1
     },
     {
      "id": "lovable",
+     "slug": "lovable-2",
      "answers": 1
     },
     {
      "id": "trello",
+     "slug": "trello-2",
      "answers": 1
     },
     {
      "id": "webflow",
+     "slug": "webflow-2",
      "answers": 1
     }
    ],
@@ -697,23 +798,28 @@
    ]
   },
   "cursor": {
+   "slug": "cursor-2",
    "answers": 16,
    "risk_answers": 0,
    "together": [
     {
      "id": "github-copilot",
+     "slug": "github-copilot-2",
      "answers": 16
     },
     {
      "id": "claude-code",
+     "slug": "claude-code-2",
      "answers": 12
     },
     {
      "id": "claude",
+     "slug": "claude-2",
      "answers": 2
     },
     {
      "id": "github",
+     "slug": "github-issues",
      "answers": 1
     }
    ],
@@ -736,19 +842,23 @@
    ]
   },
   "claude-code": {
+   "slug": "claude-code-2",
    "answers": 13,
    "risk_answers": 0,
    "together": [
     {
      "id": "github-copilot",
+     "slug": "github-copilot-2",
      "answers": 13
     },
     {
      "id": "cursor",
+     "slug": "cursor-2",
      "answers": 12
     },
     {
      "id": "github",
+     "slug": "github-issues",
      "answers": 1
     }
    ],
@@ -771,35 +881,43 @@
    ]
   },
   "claude": {
+   "slug": "claude-2",
    "answers": 34,
    "risk_answers": 0,
    "together": [
     {
      "id": "chatgpt",
+     "slug": "chatgpt-2",
      "answers": 31
     },
     {
      "id": "perplexity",
+     "slug": "perplexity-ai",
      "answers": 20
     },
     {
      "id": "github-copilot",
+     "slug": "github-copilot-2",
      "answers": 4
     },
     {
      "id": "cursor",
+     "slug": "cursor-2",
      "answers": 2
     },
     {
      "id": "notion",
+     "slug": "notion-2",
      "answers": 2
     },
     {
      "id": "clickup",
+     "slug": "clickup-2",
      "answers": 1
     },
     {
      "id": "lovable",
+     "slug": "lovable-2",
      "answers": 1
     }
    ],
@@ -847,27 +965,33 @@
    ]
   },
   "chatgpt": {
+   "slug": "chatgpt-2",
    "answers": 35,
    "risk_answers": 0,
    "together": [
     {
      "id": "claude",
+     "slug": "claude-2",
      "answers": 31
     },
     {
      "id": "perplexity",
+     "slug": "perplexity-ai",
      "answers": 22
     },
     {
      "id": "github-copilot",
+     "slug": "github-copilot-2",
      "answers": 2
     },
     {
      "id": "notion",
+     "slug": "notion-2",
      "answers": 2
     },
     {
      "id": "clickup",
+     "slug": "clickup-2",
      "answers": 1
     }
    ],
@@ -910,19 +1034,23 @@
    ]
   },
   "perplexity": {
+   "slug": "perplexity-ai",
    "answers": 23,
    "risk_answers": 0,
    "together": [
     {
      "id": "chatgpt",
+     "slug": "chatgpt-2",
      "answers": 22
     },
     {
      "id": "claude",
+     "slug": "claude-2",
      "answers": 20
     },
     {
      "id": "notion",
+     "slug": "notion-2",
      "answers": 1
     }
    ],
@@ -960,31 +1088,38 @@
    ]
   },
   "bubble": {
+   "slug": "bubble-2",
    "answers": 14,
    "risk_answers": 0,
    "together": [
     {
      "id": "lovable",
+     "slug": "lovable-2",
      "answers": 6
     },
     {
      "id": "airtable",
+     "slug": "airtable-2",
      "answers": 3
     },
     {
      "id": "webflow",
+     "slug": "webflow-2",
      "answers": 3
     },
     {
      "id": "github",
+     "slug": "github-issues",
      "answers": 1
     },
     {
      "id": "notion",
+     "slug": "notion-2",
      "answers": 1
     },
     {
      "id": "supabase",
+     "slug": "supabase-2",
      "answers": 1
     }
    ],
@@ -1007,31 +1142,38 @@
    ]
   },
   "lovable": {
+   "slug": "lovable-2",
    "answers": 9,
    "risk_answers": 0,
    "together": [
     {
      "id": "bubble",
+     "slug": "bubble-2",
      "answers": 6
     },
     {
      "id": "airtable",
+     "slug": "airtable-2",
      "answers": 2
     },
     {
      "id": "webflow",
+     "slug": "webflow-2",
      "answers": 2
     },
     {
      "id": "claude",
+     "slug": "claude-2",
      "answers": 1
     },
     {
      "id": "github",
+     "slug": "github-issues",
      "answers": 1
     },
     {
      "id": "supabase",
+     "slug": "supabase-2",
      "answers": 1
     }
    ],
@@ -1054,23 +1196,28 @@
    ]
   },
   "webflow": {
+   "slug": "webflow-2",
    "answers": 3,
    "risk_answers": 0,
    "together": [
     {
      "id": "bubble",
+     "slug": "bubble-2",
      "answers": 3
     },
     {
      "id": "lovable",
+     "slug": "lovable-2",
      "answers": 2
     },
     {
      "id": "airtable",
+     "slug": "airtable-2",
      "answers": 1
     },
     {
      "id": "github",
+     "slug": "github-issues",
      "answers": 1
     }
    ],
@@ -1088,23 +1235,28 @@
    ]
   },
   "airtable": {
+   "slug": "airtable-2",
    "answers": 3,
    "risk_answers": 0,
    "together": [
     {
      "id": "bubble",
+     "slug": "bubble-2",
      "answers": 3
     },
     {
      "id": "lovable",
+     "slug": "lovable-2",
      "answers": 2
     },
     {
      "id": "github",
+     "slug": "github-issues",
      "answers": 1
     },
     {
      "id": "webflow",
+     "slug": "webflow-2",
      "answers": 1
     }
    ],
@@ -1117,31 +1269,38 @@
    ]
   },
   "miro": {
+   "slug": "miro-2",
    "answers": 7,
    "risk_answers": 0,
    "together": [
     {
      "id": "canva",
+     "slug": "캔바-canva",
      "answers": 3
     },
     {
      "id": "asana",
+     "slug": "asana-2",
      "answers": 1
     },
     {
      "id": "clickup",
+     "slug": "clickup-2",
      "answers": 1
     },
     {
      "id": "monday",
+     "slug": "monday-com-2",
      "answers": 1
     },
     {
      "id": "notion",
+     "slug": "notion-2",
      "answers": 1
     },
     {
      "id": "trello",
+     "slug": "trello-2",
      "answers": 1
     }
    ],
@@ -1159,6 +1318,7 @@
    ]
   },
   "figma": {
+   "slug": "figma-make-ai-앱-제작-도구",
    "answers": 1,
    "risk_answers": 0,
    "together": [],
@@ -1171,27 +1331,33 @@
    ]
   },
   "canva": {
+   "slug": "캔바-canva",
    "answers": 4,
    "risk_answers": 0,
    "together": [
     {
      "id": "miro",
+     "slug": "miro-2",
      "answers": 3
     },
     {
      "id": "asana",
+     "slug": "asana-2",
      "answers": 1
     },
     {
      "id": "clickup",
+     "slug": "clickup-2",
      "answers": 1
     },
     {
      "id": "jira",
+     "slug": "jira-2",
      "answers": 1
     },
     {
      "id": "monday",
+     "slug": "monday-com-2",
      "answers": 1
     }
    ],
@@ -1209,15 +1375,18 @@
    ]
   },
   "supabase": {
+   "slug": "supabase-2",
    "answers": 1,
    "risk_answers": 0,
    "together": [
     {
      "id": "bubble",
+     "slug": "bubble-2",
      "answers": 1
     },
     {
      "id": "lovable",
+     "slug": "lovable-2",
      "answers": 1
     }
    ],

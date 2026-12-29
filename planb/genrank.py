@@ -5,6 +5,8 @@
 import json
 import os
 import re
+import sys
+import time
 import urllib.parse
 import urllib.request
 from collections import Counter
@@ -75,5 +77,20 @@ def main():
     print(f"질문 {len(res)}개 (답변 없음 {empty}개), 답변 {n}개, 측정 주 {weeks}")
 
 
+def fetch_weeks(tool, weeks, out):
+    """이번 주에 이 도구가 나온 질문을 지난 주들에서도 받는다: python3 -m planb.genrank notion 2026-12-20 ..."""
+    svc, now = services(), json.loads(RAW.read_text("utf-8"))
+    slugs = sorted({q["slug"] for q, _, t in answers(now, svc) if tool in t})
+    res = [r for r in now if r["question"]["slug"] in slugs]
+    for i, (s, w) in enumerate((s, w) for w in weeks for s in slugs):
+        if i:
+            time.sleep(2.1)  # 분당 30건 한도
+        res.append(get(f"/questions/{s}/results", week=w))
+    out.write_text(json.dumps(res, ensure_ascii=False), "utf-8")
+
+
 if __name__ == "__main__":
-    main()
+    if len(sys.argv) > 2:
+        fetch_weeks(sys.argv[1], sys.argv[2:], ROOT / "data" / f"{sys.argv[1]}_{len(sys.argv) - 1}w.json")
+    else:
+        main()

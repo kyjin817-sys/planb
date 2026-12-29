@@ -188,8 +188,8 @@ def test_dataset_reports_excluded_and_keeps_states(con):
     save(con, "a", a, T0 + 10 * DAY)
     svc = [{**tool("a"), "name": "A", "company": "X", "status_host": "a.test"},
            {**tool("b"), "name": "B", "company": "X", "status_host": "b.test"}]
-    rec = {"week": "2026-12-27", "tools": {"a": {"answers": 9, "risk_answers": 0, "questions": [],
-                                                  "together": [{"id": "b", "answers": 3}]}}}
+    rec = {"week": "2026-12-27", "tools": {"a": {"slug": "a", "answers": 9, "risk_answers": 0, "questions": [],
+                                                  "together": [{"id": "b", "slug": "b", "answers": 3}]}}}
     t = dataset(con, svc, rec, T0 + 10 * DAY)["tools"][0]
     assert (len(t["outages"]), t["excluded"]) == (1, 1)
     assert t["outages"][0]["lanes"][0]["state"] == r.UNAVAILABLE and t["together"][0]["same"]
@@ -204,3 +204,9 @@ def test_recovery_notice_ends_outage_before_notice_closes():
     assert (n["ended"], n["closed"]) == (T0 + 17 * 60, T0 + 186 * 60)
     x["incident_updates"].insert(1, up("identified", 60))  # 다시 나빠짐
     assert normalize(x)["ended"] == T0 + 186 * 60
+
+
+def test_drill_refuses_stale_hand_count(con):
+    from planb.drill import summarize
+    with pytest.raises(SystemExit):  # 답변이 바뀌면 사람이 다시 읽기 전까지 "0개"를 내보내지 않는다
+        summarize([], SVC, con)

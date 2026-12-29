@@ -1,0 +1,110 @@
+{
+ "answers": 126,
+ "warned_outage": 0,
+ "advised_backup": 2,
+ "checked": "2026-12-29",
+ "weeks": [
+  [
+   "2026-12-06",
+   31
+  ],
+  [
+   "2026-12-13",
+   34
+  ],
+  [
+   "2026-12-20",
+   29
+  ],
+  [
+   "2026-12-27",
+   32
+  ]
+ ],
+ "wiki_answers": 24,
+ "tools": [
+  {
+   "name": "Confluence",
+   "slug": "confluence-2",
+   "answers": 22,
+   "state": "no_notice",
+   "tracked": true
+  },
+  {
+   "name": "Outline",
+   "slug": "outline",
+   "answers": 14,
+   "state": "unavailable",
+   "tracked": false
+  },
+  {
+   "name": "Slite",
+   "slug": "slite-2",
+   "answers": 11,
+   "state": "unavailable",
+   "tracked": false
+  },
+  {
+   "name": "Slab",
+   "slug": "slab",
+   "answers": 8,
+   "state": "unavailable",
+   "tracked": false
+  }
+ ],
+ "questions": [
+  {
+   "slug": "productivity-groupware-best-general-4",
+   "text": "사내 위키로 쓰기 좋은 툴 뭐 있어?",
+   "answers": 24
+  },
+  {
+   "slug": "project-management-tools-small-teams-ko",
+   "text": "소규모 팀에 가장 잘 맞는 프로젝트 관리 도구는?",
+   "answers": 22
+  },
+  {
+   "slug": "project-management-tools-ko",
+   "text": "가장 좋은 프로젝트 관리 도구는?",
+   "answers": 20
+  },
+  {
+   "slug": "productivity-best-general-3",
+   "text": "회사에서 쓰기 좋은 협업툴 추천해 줘",
+   "answers": 20
+  },
+  {
+   "slug": "project-management-tools-offer-value-tight-budget-ko",
+   "text": "예산이 적을 때 쓰기 좋은 가성비 프로젝트 관리 도구는?",
+   "answers": 18
+  },
+  {
+   "slug": "productivity-projects-best-general",
+   "text": "개발팀 이슈 관리 툴은 뭐가 좋아?",
+   "answers": 11
+  },
+  {
+   "slug": "ai-assistants-everyday-tasks-ko",
+   "text": "일상 업무에 가장 좋은 AI 어시스턴트는?",
+   "answers": 5
+  },
+  {
+   "slug": "productivity-projects-best-general-2",
+   "text": "간트 차트로 일정 관리하기 좋은 프로젝트 관리 툴 추천해 줘",
+   "answers": 2
+  },
+  {
+   "slug": "ai-assistants-businesses-ko",
+   "text": "기업용으로 가장 좋은 AI 어시스턴트는?",
+   "answers": 2
+  },
+  {
+   "slug": "no-code-platforms-non-technical-founders-ko",
+   "text": "개발 지식이 없는 창업자에게 가장 좋은 노코드 플랫폼은?",
+   "answers": 2
+  }
+ ],
+ "start": 1792726699,
+ "eased": 1792727689,
+ "closed": 1792737870
+}
