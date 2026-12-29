@@ -14,7 +14,7 @@ SCHEMA = """
 CREATE TABLE IF NOT EXISTS incidents(
   service TEXT NOT NULL, incident_id TEXT NOT NULL, name TEXT NOT NULL,
   impact TEXT NOT NULL, status TEXT NOT NULL,
-  started INTEGER NOT NULL, ended INTEGER,
+  started INTEGER NOT NULL, ended INTEGER, closed INTEGER,
   url TEXT, components TEXT NOT NULL DEFAULT '[]', flags TEXT NOT NULL DEFAULT '[]',
   PRIMARY KEY(service, incident_id));
 CREATE TABLE IF NOT EXISTS coverage(

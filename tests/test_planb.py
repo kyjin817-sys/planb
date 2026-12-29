@@ -193,3 +193,14 @@ def test_dataset_reports_excluded_and_keeps_states(con):
     t = dataset(con, svc, rec, T0 + 10 * DAY)["tools"][0]
     assert (len(t["outages"]), t["excluded"]) == (1, 1)
     assert t["outages"][0]["lanes"][0]["state"] == r.UNAVAILABLE and t["together"][0]["same"]
+
+
+def test_recovery_notice_ends_outage_before_notice_closes():
+    """Notion 2026-10-23: 접속은 17분 만에 복구됐고 공지는 3시간 뒤에 닫혔다."""
+    up = lambda st, m: {"status": st, "created_at": iso(T0 + m * 60)}
+    x = raw("1", T0, T0 + 186 * 60)
+    x["incident_updates"] = [up("resolved", 186), up("monitoring", 23), up("monitoring", 17), up("investigating", 0)]
+    n = normalize(x)
+    assert (n["ended"], n["closed"]) == (T0 + 17 * 60, T0 + 186 * 60)
+    x["incident_updates"].insert(1, up("identified", 60))  # 다시 나빠짐
+    assert normalize(x)["ended"] == T0 + 186 * 60

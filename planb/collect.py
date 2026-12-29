@@ -13,6 +13,21 @@ DAY = 86400
 LONG = 3 * DAY
 
 
+def eased_at(raw):
+    """회사가 '복구됐고 지켜보는 중'(monitoring)이라고 알린 시각. 그 뒤 다시 나빠졌으면 마지막 복구 알림.
+
+    resolved_at은 공지를 닫은 시각이라 실제 복구보다 몇 시간씩 늦을 수 있다.
+    """
+    ups = sorted((epoch(u.get("display_at") or u["created_at"]), u.get("status")) for u in raw.get("incident_updates") or [])
+    eased = None
+    for t, status in ups:
+        if status == "monitoring":
+            eased = eased or t
+        elif status in ("investigating", "identified"):
+            eased = None
+    return eased
+
+
 def normalize(raw):
     """원본 공지 하나를 표준 형식으로 바꾼다. 의심스러운 값은 추측하지 않고 표시한다.
 
@@ -31,6 +46,10 @@ def normalize(raw):
     if ended is not None:
         times = [t for t in times if t <= ended] or [ended]
     started = min(times)
+    closed = ended
+    eased = eased_at(raw)
+    if eased is not None and started < eased and (ended is None or eased < ended):
+        ended = eased
     if ended is not None and ended == started:
         flags.append("duration_unknown")
     if ended is not None and ended - started > LONG:
@@ -42,7 +61,7 @@ def normalize(raw):
         flags.append("unknown_impact")
         impact = "unknown"
     return dict(incident_id=str(raw["id"]), name=raw["name"].strip(), impact=impact,
-                status=status, started=started, ended=ended,
+                status=status, started=started, ended=ended, closed=closed,
                 url=raw.get("shortlink"),
                 components=sorted({c["name"] for c in raw.get("components") or []}), flags=flags)
 
@@ -80,8 +99,8 @@ def feed_warning(raws, items, now):
 def save(con, service, raws, now):
     items = [normalize(r) for r in raws]
     for i in items:
-        con.execute("INSERT OR REPLACE INTO incidents VALUES(?,?,?,?,?,?,?,?,?,?)",
-                    (service, i["incident_id"], i["name"], i["impact"], i["status"], i["started"], i["ended"],
+        con.execute("INSERT OR REPLACE INTO incidents VALUES(?,?,?,?,?,?,?,?,?,?,?)",
+                    (service, i["incident_id"], i["name"], i["impact"], i["status"], i["started"], i["ended"], i["closed"],
                      i["url"], json.dumps(i["components"], ensure_ascii=False), json.dumps(i["flags"])))
     start = observed_from(raws, items)
     if start is not None and start < now:
