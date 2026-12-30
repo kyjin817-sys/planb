@@ -210,3 +210,22 @@ def test_drill_refuses_stale_hand_count(con):
     from planb.drill import summarize
     with pytest.raises(SystemExit):  # 답변이 바뀌면 사람이 다시 읽기 전까지 "0개"를 내보내지 않는다
         summarize([], SVC, con)
+
+
+def test_refresh_keeps_old_when_week_is_incomplete():
+    from planb.recommend import check
+    old = {"week": "2026-12-27", "answers": 100}
+    check(old, {"week": "2027-01-03", "answers": 95})
+    for bad in ({"week": "2027-01-03", "answers": 40}, {"week": "2026-12-20", "answers": 100}):
+        with pytest.raises(SystemExit):
+            check(old, bad)
+
+
+def test_refresh_does_not_mix_weeks():
+    from planb.store import services
+    from planb.recommend import summarize
+    def r(week):
+        return {"week_start": week, "question": {"slug": week, "text": "q"}, "responses": [
+            {"status": "ok", "response_text": "Notion", "entities": [{"name": "Notion", "slug": "n"}]}]}
+    out = summarize([r("2026-12-27"), r("2027-01-03")], services())
+    assert (out["week"], out["answers"]) == ("2027-01-03", 1)

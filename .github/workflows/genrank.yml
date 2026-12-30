@@ -1,0 +1,35 @@
+name: GenRank 주간 갱신
+on:
+  schedule:
+    - cron: "23 1 * * 2,4"  # 화·목 오전 10시 23분(한국 시간). 일요일은 API 한도가 줄어 피한다.
+  workflow_dispatch:
+concurrency: collect
+permissions:
+  contents: write
+  actions: write
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -q pytest && python -m pytest -q
+      - name: GenRank 답변 받기 (원문은 저장하지 않음)
+        env:
+          GENRANK_API_KEY: ${{ secrets.GENRANK_API_KEY }}
+        run: python -m planb.genrank
+      - run: python -m planb.recommend
+      - run: python -m planb.build
+      - name: 집계 저장
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add history/recommend.json
+          git diff --cached --quiet && { echo "바뀐 값 없음"; exit 0; }
+          git commit -m "GenRank 추천 집계 갱신"
+          git pull --rebase && git push
+          gh workflow run collect.yml

@@ -99,7 +99,7 @@ def page(data, t, base, root, home):
     body = (WEB / "page.html").read_text("utf-8")
     h1 = "마감 전에 쓰던 도구가 멈춘다면" if home else f"마감 전에 {e(t['name'])} 장애가 난다면"
     for k, v in {"TITLE": e(title), "DESC": e(desc), "URL": base + path, "ROOT": root, "H1": h1, "OPTIONS": opts,
-                 "TABLE": table(t), "SOURCES": sources(t, data["week"]), "LINKS": links, "NAME": e(t["name"]), "OG": f"{base}og/{t['id']}.png",
+                 "TABLE": table(t), "SOURCES": sources(t, data["week"]), "LINKS": links, "NAME": e(t["name"]), "OG": f"{base}og/{t['id'] if (WEB / 'og' / (t['id'] + '.png')).exists() else 'home'}.png",
                  "LD": json.dumps(ld, ensure_ascii=False).replace("<", "\\u003c"),
                  "DATA": json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("<", "\\u003c")}.items():
         body = body.replace("{{" + k + "}}", v)
@@ -125,6 +125,10 @@ def drill_page(data, d, base):
     body = (f"<p>AI 6곳에 도구를 추천해 달라고 물은 답변 중 <a href='{GENRANK}/e/notion-2'>노션</a>이 나온 {d['answers']}개를 확인했습니다. "
             f"문서를 백업하거나 내보낼 수 있는지 보라고 한 답은 {d['advised_backup']}개였습니다.</p><ul>{qs}</ul>"
             f"<p>{span}, 출처 GenRank.com. 관련 낱말로 찾은 문장을 읽고 셌습니다({d['checked']}). 장애를 물은 질문이 아니므로 AI가 모른다는 뜻은 아닙니다.</p>")
+    now = next((t for t in data["tools"] if t["id"] == "notion"), None)
+    if now:
+        body += (f"<p>가장 최근 측정 주({data['week']})에는 노션이 AI 답변 {now['answers']}개에 나왔습니다. "
+                 "이 숫자는 매주 자동으로 다시 셉니다. <a href='t/notion/'>노션과 함께 나온 도구 보기</a></p>")
     notices = "".join(f"<li><b>{kst(t, '%H:%M')}</b><span>{e(x)}</span></li>" for t, x in NOTICES)
     links = "".join(f"<li><a href='t/{x['id']}/'>{e(x['name'])}</a></li>" for x in data["tools"])
     ld = {"@context": "https://schema.org", "@type": "WebApplication", "name": "플랜B: 노션이 멈춘 16분 훈련", "url": base,

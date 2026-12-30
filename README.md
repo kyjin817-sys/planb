@@ -58,5 +58,6 @@ python3 -m http.server -d dist
 - 장애: 각 회사의 공식 상태 페이지. 회사가 직접 공지한 것만 포함한다.
 - 장애 이력은 `history/status.json`에 쌓이며 GitHub Actions가 6시간마다 갱신하고 사이트를 다시 배포한다.
 - 한 상태 페이지를 여러 제품이 쓰면(GitHub, Claude, Cursor) 공지에 적힌 구성요소로 나눈다. 구성요소가 없는 공지는 판단을 보류한다.
+- 추천 집계(`history/recommend.json`)는 GitHub Actions가 화·목요일에 새 측정 주를 확인해 갱신한다. 답변이 크게 줄었으면 지난 집계를 그대로 둔다. 훈련 화면의 126개는 사람이 읽고 센 값이라 측정 주를 고정했다.
 - 추천: 출처 [GenRank.com](https://www.genrank.com/ko-kr). 원문은 `data/`에만 두고 저장소에 올리지 않는다.
 - 나중에 등록된 공지는 `display_at`으로 실제 시각을 복원하고, 복원할 수 없으면 판단을 보류한다.
