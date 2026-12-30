@@ -4,7 +4,7 @@
 
 **바로 해 보기: https://kyjin817-sys.github.io/planb/**
 
-GenRank.com 개발·영상 공모전 2027 개발 트랙 출품작 (개발 중).
+GenRank.com 개발·영상 공모전 2027 개발 트랙 출품작.
 
 1. [훈련 시작]을 누르면 연습용 문서가 멈추고 노션의 실제 공지가 당시 시각대로 도착한다.
 2. 내 기기에서 발표 자료 사본을 진짜로 찾아 연다. 파일 이름과 저장한 날짜만 브라우저 안에서 읽고 보내지 않는다.
@@ -58,6 +58,12 @@ python3 -m http.server -d dist
 - 장애: 각 회사의 공식 상태 페이지. 회사가 직접 공지한 것만 포함한다.
 - 장애 이력은 `history/status.json`에 쌓이며 GitHub Actions가 6시간마다 갱신하고 사이트를 다시 배포한다.
 - 한 상태 페이지를 여러 제품이 쓰면(GitHub, Claude, Cursor) 공지에 적힌 구성요소로 나눈다. 구성요소가 없는 공지는 판단을 보류한다.
-- 추천 집계(`history/recommend.json`)는 GitHub Actions가 화·목요일에 새 측정 주를 확인해 갱신한다. 답변이 크게 줄었으면 지난 집계를 그대로 둔다. 훈련 화면의 126개는 사람이 읽고 센 값이라 측정 주를 고정했다.
+- 추천 집계(`history/recommend.json`)는 GitHub Actions가 화·목요일에 새 측정 주를 확인해 갱신한다. 답변이 크게 줄었으면 지난 집계를 그대로 둔다. 훈련 화면의 126개는 문장을 하나씩 읽고 센 값이라 측정 주를 고정했다.
 - 추천: 출처 [GenRank.com](https://www.genrank.com/ko-kr). 원문은 `data/`에만 두고 저장소에 올리지 않는다.
 - 나중에 등록된 공지는 `display_at`으로 실제 시각을 복원하고, 복원할 수 없으면 판단을 보류한다.
+
+## 만든 과정
+
+AI 코딩 도구 Claude Code로 주제 후보 조사와 제안, 코드, 테스트, 화면 설계와 문구, AI 답변 문장 판정(126개 중 0개, 2개), 시연 영상 녹화를 했다. 주제 결정과 방향, 공개와 제출 결정은 사람이 했다.
+
+글꼴: Do Hyeon, Gothic A1 (Google Fonts, SIL Open Font License 1.1).

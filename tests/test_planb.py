@@ -208,7 +208,7 @@ def test_recovery_notice_ends_outage_before_notice_closes():
 
 def test_drill_refuses_stale_hand_count(con):
     from planb.drill import summarize
-    with pytest.raises(SystemExit):  # 답변이 바뀌면 사람이 다시 읽기 전까지 "0개"를 내보내지 않는다
+    with pytest.raises(SystemExit):  # 답변이 바뀌면 다시 읽기 전까지 "0개"를 내보내지 않는다
         summarize([], SVC, con)
 
 

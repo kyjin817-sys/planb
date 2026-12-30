@@ -13,7 +13,7 @@ RAW = ROOT / "data" / "notion_4w.json"
 OUT = ROOT / "history" / "drill.json"
 QUESTION = "productivity-groupware-best-general-4"  # 사내 위키로 쓰기 좋은 툴 뭐 있어?
 INCIDENT = "01M5KDD3F5QY6FNBRV6P3RK4PK"
-# 답변에서 관련 문장을 찾아 사람이 읽고 센 값. 답변이 바뀌면 다시 읽어야 한다.
+# 답변에서 관련 문장을 찾아 하나씩 읽고 센 값. 답변이 바뀌면 다시 읽어야 한다.
 REVIEW = {"answers": 126, "warned_outage": 0, "advised_backup": 2, "checked": "2026-12-29"}
 
 
