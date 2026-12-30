@@ -229,3 +229,30 @@ def test_refresh_does_not_mix_weeks():
             {"status": "ok", "response_text": "Notion", "entities": [{"name": "Notion", "slug": "n"}]}]}
     out = summarize([r("2026-12-27"), r("2027-01-03")], services())
     assert (out["week"], out["answers"]) == ("2027-01-03", 1)
+
+
+def test_every_drill_builds_and_matches_its_incident(tmp_path, monkeypatch):
+    import json
+    from planb import build
+    monkeypatch.setattr(build, "DIST", tmp_path / "dist")
+    build.main("https://example.com/")
+    for s in json.loads((build.ROOT / "config" / "drills.json").read_text("utf-8")):
+        page = (tmp_path / "dist" / s["path"] / "index.html").read_text("utf-8")
+        assert "{{" not in page and "출처 GenRank.com" in page
+        d = json.loads(page.split('id="data">')[1].split("</script>")[0])
+        assert abs(d["notices"][0]["at"] - d["start"]) <= 1  # 번역해 둔 공지와 기록의 시각이 같다
+        assert any(abs(n["at"] - d["eased"]) <= 1 for n in d["notices"])
+        assert f"{(d['eased'] - d['start']) // 60}분" in s["title"]
+    cc = (tmp_path / "dist" / "drill" / "claude-code" / "index.html").read_text("utf-8")
+    assert '"Cursor": {"down": true' in cc and "08:39" in cc
+
+
+def test_minor_overlap_is_not_called_down(con):
+    from planb.build import drill_tools
+    save(con, "a", [raw("1", T0, T0 + 3600)], T0 + 10 * DAY)
+    save(con, "b", [raw("2", T0, T0 + 3600, "minor")], T0 + 10 * DAY)
+    by = {"b": {**tool("b"), "name": "B"}}
+    inc = con.execute("SELECT * FROM incidents WHERE service='a'").fetchone()
+    rec = {"tools": {"a": {"answers": 4, "together": [{"id": "b", "slug": "b", "answers": 4}]}}}
+    _, (b,) = drill_tools(con, by, {"id": "x", "tool": "a", "down": {}}, inc, rec, {})
+    assert b["state"] == r.INCIDENT and not b["down"]  # 겹쳤지만 읽고 확인하지 않은 공지는 "멈췄다"고 하지 않는다

@@ -11,6 +11,16 @@ GenRank.com 개발·영상 공모전 2027 개발 트랙 출품작.
 3. AI가 노션과 함께 꺼낸 문서 도구 중 옮겨 쓸 곳을 정한다.
 4. 못 한 일이 오늘 밤 할 일로 남고, 조원에게 훈련을 보내거나 제출 하루 전 알림을 달력에 넣는다.
 
+훈련은 세 가지다. 옮겨 갈 후보는 GenRank.com 답변에서 함께 나온 도구이고, 고르면 그 도구가 같은 시간에 장애를 공지했는지 알려 준다.
+
+| 훈련 | 실제 장애 (한국 시간) | AI가 함께 말한 도구의 그때 |
+|---|---|---|
+| [노션](https://kyjin817-sys.github.io/planb/) | 2026-10-23 12:38, 16분 | Confluence는 공지된 장애 없음 |
+| [Claude Code](https://kyjin817-sys.github.io/planb/drill/claude-code/) | 2026-10-24 08:37, 16분 | **Cursor도 08:39에 장애 공지.** 고르면 막힌다 |
+| [Claude](https://kyjin817-sys.github.io/planb/drill/claude/) | 2026-12-07 16:30, 51분 | ChatGPT, Perplexity는 공지된 장애 없음 |
+
+공지 시간이 겹쳐도 바로 "멈췄다"고 하지 않는다. 공지를 읽고 확인한 것만 `config/drills.json`의 `down`에 적는다. GitHub 장애와 겹친 Jira·Notion 공지는 메일 연동 같은 작은 문제여서 뺐다.
+
 **찾은 사실**: 노션이 나온 AI 답변 126개(측정 주 2026-12-06~12-27) 중 노션이 멈출 수 있다고 알려 준 답은 0개, 백업이나 내보내기를 확인하라고 한 답은 2개다. 관련 낱말로 찾은 문장을 읽고 셌다. 답변 수가 바뀌면 `planb/drill.py`가 멈추고 다시 읽으라고 알린다.
 
 ## 쓴 GenRank.com API
@@ -18,7 +28,7 @@ GenRank.com 개발·영상 공모전 2027 개발 트랙 출품작.
 | 경로 | 쓰는 곳 | 화면 |
 |---|---|---|
 | `GET /api/v2/categories/{key}/questions` | `planb/genrank.py` | 물은 질문 목록 |
-| `GET /api/v2/questions/results` | `planb/genrank.py` | 함께 추천된 도구 (도구별 장애 기록) |
+| `GET /api/v2/questions/results` | `planb/genrank.py` | 함께 추천된 도구 (Claude Code·Claude 훈련의 옮겨 갈 후보, 도구별 장애 기록) |
 | `GET /api/v2/questions/{slug}/results?week=` | 4주치 수집 | 126개 중 0개, 옮겨 쓸 문서 도구 |
 
 키는 환경 변수 `GENRANK_API_KEY`로만 읽고 화면과 저장소에 두지 않는다. 받은 응답은 저장해 두고 화면은 집계만 쓴다.
